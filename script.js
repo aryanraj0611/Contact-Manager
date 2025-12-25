@@ -31,8 +31,6 @@ const categoryRadios = form.querySelectorAll("input[name='category']");
 
 const submitButton = form.querySelector(".submit-btn");
 
-// CODE STARTS HERE
-
 function saveToLocalStorage(obj) {
   if (localStorage.getItem("tasks") === null) {
     let oldTasks = [];
@@ -194,7 +192,7 @@ function showCards() {
     card.appendChild(buttonsDiv);
 
     //add the card to the DOM (for example, inside a container)
-    document.querySelector(".stack").appendChild(card); // or any container of your choice
+    document.querySelector(".stack").appendChild(card); 
 
 
     const dltBtn = document.createElement("button");
